@@ -2,8 +2,14 @@
 ## Title: Addon Control
 ## Notes: Manage addons, memory usage, always-load locks, and account-wide profiles.
 ## Author: Copper
-## Version: 1.0.1
+## Version: 1.1.0
+## DefaultState: enabled
 ## SavedVariables: AddonControlDB
 ## SavedVariablesPerCharacter: AddonControlCharDB
 
-AddonControl.lua
+Core.lua
+Profiles.lua
+UI_Profiles.lua
+UI_Report.lua
+UI_Main.lua
+Integration.lua
