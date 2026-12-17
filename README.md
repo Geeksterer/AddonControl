@@ -2,6 +2,8 @@
 
 **AddonControl** by Copper is a lightweight, zero-dependency World of Warcraft 3.3.5a (WotLK) in-game addon manager. Enable or disable addons, load Load-on-Demand addons on the fly, lock essential addons across all characters, manage account-wide profiles, monitor live memory (and optional CPU) usage, and export clean reports without logging out to the character selection screen.
 
+![CLC_MAGE Panel](https://i.imgur.com/2abryqq.png)
+
 ---
 
 ## Downloading & Installing
